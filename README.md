@@ -1,129 +1,22 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:1C2541,100:3A86FF&height=200&section=header&text=Swaroop%20Mane&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20Ideas%20Into%20Software&descAlignY=60&descSize=16" />
+README
+ · MD
+<div align="center"> <img width="100%" alt="Swaroop Mane — Building Ideas Into Software" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:1C2541,100:3A86FF&height=200&section=header&text=Swaroop%20Mane&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20Ideas%20Into%20Software&descAlignY=60&descSize=16" /> <img alt="Typing animation: Computer Science Student, Full Stack Development, Machine Learning" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=3A86FF&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Java+%7C+Python+%7C+Full+Stack+Development;Exploring+Machine+Learning+%26+AI;Building+Projects+That+Solve+Real+Problems" /> <br/>
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=3A86FF&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Java+%7C+Python+%7C+Full+Stack+Development;Exploring+Machine+Learning+%26+AI;Building+Projects+That+Solve+Real+Problems" />
-
-[![GitHub](https://img.shields.io/badge/GitHub-Swaroop677-181717?style=for-the-badge&logo=github)](https://github.com/Swaroop677)
+<a href="https://github.com/Swaroop677"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Swaroop677-181717?style=for-the-badge&logo=github" /></a> <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a> <a href="mailto:YOUR_EMAIL@example.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-3A86FF?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
+<h2 align="center">👨‍💻 About Me</h2> <p align="center"> I'm Swaroop, a computer science student who likes turning ideas into working software.<br/> I build full-stack apps and machine learning projects, from data and model to a deployed product. </p> <p align="center"> 💻 Java, Python and JavaScript &nbsp;•&nbsp; 🧠 Data Structures &amp; Algorithms<br/> 🤖 Machine Learning &amp; AI-powered apps &nbsp;•&nbsp; 🌐 Backend &amp; full-stack systems </p> <p align="center"> <b>Currently:</b> sharpening my problem-solving and building larger, production-style projects.<br/> <!-- TODO: add a concrete line, e.g. "Learning Spring Boot" or "Open to internships — summer 2027" --> </p>
+<h2 align="center">🛠️ Tech Stack</h2> <p align="center"><b>Languages</b></p> <p align="center"> <img alt="Java, Python, JavaScript, C" src="https://skillicons.dev/icons?i=java,python,js,c" /> </p> <p align="center"><b>Web Development</b></p> <p align="center"> <img alt="HTML, CSS, React, Vite, Tailwind, Bootstrap" src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind,bootstrap" /> </p> <p align="center"><b>Backend &amp; Databases</b></p> <p align="center"> <img alt="FastAPI, MySQL, SQLite, Docker" src="https://skillicons.dev/icons?i=fastapi,mysql,sqlite,docker" /> </p> <p align="center"><b>Machine Learning</b></p> <p align="center"> <img alt="Scikit-learn" src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" /> <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" /> <img alt="XGBoost" src="https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge" /> </p> <p align="center"><b>Tools</b></p> <p align="center"> <img alt="Git, GitHub, VS Code, IntelliJ IDEA, Figma" src="https://skillicons.dev/icons?i=git,github,vscode,idea,figma" /> </p>
+<h2 align="center">🚀 Featured Projects</h2> <table align="center"> <tr> <td align="center" width="50%" valign="top"> <h3>⚽ PlayerValue</h3> <b>Football Market Intelligence</b> <br/><br/> Estimates football players' market values from performance statistics using machine learning. <!-- TODO: add one result, e.g. "XGBoost model, R² = 0.xx on N players" --> <br/><br/> <sub><b>Python • FastAPI • XGBoost • SQLite • JavaScript</b></sub> <br/><br/> <a href="https://player-value-lyart.vercel.app/">🌐 Live Demo</a> &nbsp;|&nbsp; <a href="https://github.com/Swaroop677/PlayerValue">💻 Source Code</a> </td> <td align="center" width="50%" valign="top"> <h3>✈️ WayFare</h3> <b>Flight Price Intelligence</b> <br/><br/> Predicts flight prices and surfaces pricing analytics from flight data with machine learning. <!-- TODO: add one result, e.g. "Random Forest, MAE = ₹xxx on N flights" --> <br/><br/> <sub><b>React • Python • Scikit-learn • Pandas • Tailwind CSS</b></sub> <br/><br/> <a href="https://way-fare-beta.vercel.app/">🌐 Live Demo</a> &nbsp;|&nbsp; <a href="https://github.com/Swaroop677/WayFare">💻 Source Code</a> </td> </tr> <tr> <td align="center" colspan="2" valign="top"> <h3>🏥 MedCare</h3> <b>Hospital Appointment System</b> <br/><br/> A Java web app for patient registration, appointment booking and appointment management. <br/><br/> <sub><b>Java • Servlets • JSP • Bootstrap • Maven</b></sub> <br/><br/> <a href="https://github.com/Swaroop677/hospital-booking-system">💻 Source Code</a> </td> </tr> </table> <p align="center"> <b>More:</b> <a href="https://github.com/Swaroop677/Mastermind-game">🎮 Mastermind Game</a> (Python) &nbsp;•&nbsp; <a href="https://github.com/Swaroop677/animation-demos">🎨 Animation Demos</a> (HTML, CSS, JS) </p>
+<h2 align="center">📊 GitHub Stats</h2> <p align="center"> <img height="170" alt="Swaroop677 GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Swaroop677&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" /> <img height="170" alt="Swaroop677 top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Swaroop677&layout=compact&theme=tokyonight&hide_border=true" /> </p>
+<div align="center"> <h2>🤝 Let's Connect</h2>
 
----
+I'm always happy to talk about projects, ML, or software engineering.
 
-## 👨‍💻 About Me
-
-Hi! I'm Swaroop, a computer science student interested in software development, problem solving, and building practical applications.
-
-- 💻 Working with Java, Python and JavaScript.
-- 🧠 Practicing Data Structures & Algorithms.
-- 🤖 Exploring Machine Learning and AI-powered applications.
-- 🌐 Interested in backend development and full-stack systems.
-- ⚡ I enjoy turning ideas into functional projects.
-
-**Currently focused on:** Improving my problem-solving skills and building more advanced software projects.
-
----
-
-## 🛠️ Tech Stack
-
-### Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=java,python,js,c" />
-</p>
-
-### Web Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind,bootstrap" />
-</p>
-
-### Backend, Database & Machine Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,mysql,sqlite,docker,python" />
-</p>
-
-### Tools & Development Environment
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,figma" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-### ⚽ PlayerValue — Football Market Intelligence
-
-A football player market valuation platform using performance statistics and machine learning to estimate player market values.
-
-**Tech Stack:** Python, FastAPI, XGBoost, SQLite, JavaScript
-
-🌐 [Live Demo](https://player-value-lyart.vercel.app/) | 💻 [Source Code](https://github.com/Swaroop677/PlayerValue)
-
-### ✈️ WayFare — Flight Price Intelligence
-
-An AI-powered flight price prediction and analytics platform built around flight pricing data and machine learning.
-
-**Tech Stack:** React, Python, Scikit-learn, Pandas, Tailwind CSS
-
-🌐 [Live Demo](https://way-fare-beta.vercel.app/) | 💻 [Source Code](https://github.com/Swaroop677/WayFare)
-
-### 🏥 MedCare — Hospital Appointment System
-
-A Java web application for hospital appointment booking, patient registration and appointment management.
-
-**Tech Stack:** Java, Servlets, JSP, Bootstrap, Maven
-
-💻 [Source Code](https://github.com/Swaroop677/hospital-booking-system)
-
-### 🎮 Mastermind Game
-
-A Python implementation of the classic code-breaking game.
-
-**Tech Stack:** Python
-
-💻 [Source Code](https://github.com/Swaroop677/Mastermind-game)
-
-### 🎨 Animation Demos
-
-A collection of interactive UI animation experiments using CSS and vanilla JavaScript.
-
-**Tech Stack:** HTML, CSS, JavaScript
-
-💻 [Source Code](https://github.com/Swaroop677/animation-demos)
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Swaroop677&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Swaroop677&layout=compact&theme=tokyonight&hide_border=true" />
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" /></a> <a href="mailto:YOUR_EMAIL@example.com"><img alt="Email" src="https://img.shields.io/badge/Email-3A86FF?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Swaroop677&theme=tokyonight&hide_border=true" />
+<i>"Great things are built one commit at a time."</i>
 
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Swaroop677)
-
-</div>
-
-<div align="center">
-
-### "Great things are built one commit at a time."
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:1C2541,100:3A86FF&height=100&section=footer" />
-
-</div>
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:1C2541,100:3A86FF&height=100&section=footer" /> </div>
