@@ -6,10 +6,10 @@
 
 <br/>
 
-<a href="https://github.com/Swaroop677"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Swaroop677-181717?style=for-the-badge&logo=github" /></a>
-<a href="https://www.linkedin.com/in/swaroop-mane-035a6120b/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>
-<a href="https://x.com/SwaroopMane22"><img alt="X (Twitter)" src="https://img.shields.io/badge/X-@SwaroopMane22-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-<a href="mailto:swaroop.mane@somaiya.edu"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-3A86FF?style=for-the-badge" /></a>
+<a href="https://github.com/Swaroop677"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/swaroop-mane-035a6120b/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://x.com/SwaroopMane22"><img alt="X (Twitter)" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="mailto:swaroop.mane@somaiya.edu"><img alt="Email" src="https://img.shields.io/badge/Email-3A86FF?style=for-the-badge" /></a>
 
 </div>
 
@@ -71,9 +71,9 @@ I build full-stack apps and machine learning projects, from data and model to a 
 
 I'm always happy to talk about projects, ML, or software engineering.
 
-<a href="https://github.com/Swaroop677"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" /></a>
-<a href="https://www.linkedin.com/in/swaroop-mane-035a6120b/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" /></a>
-<a href="https://x.com/SwaroopMane22"><img alt="X (Twitter)" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+<a href="https://github.com/Swaroop677"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/swaroop-mane-035a6120b/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://x.com/SwaroopMane22"><img alt="X (Twitter)" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="mailto:swaroop.mane@somaiya.edu"><img alt="Email" src="https://img.shields.io/badge/Email-3A86FF?style=for-the-badge" /></a>
 
 <br/>
